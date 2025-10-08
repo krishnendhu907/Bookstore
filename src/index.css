@@ -1,6 +1,5 @@
+@import "tailwindcss";
 *{
-  margin: 0px;
-  padding: 0px;
-  box-sizing: border-box;
-    font-family: "Bebas Neue", sans-serif;
+ 
+    font-family: "Instrument Serif", serif;
 }
